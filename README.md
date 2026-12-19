@@ -105,16 +105,17 @@ Each command, and the CLI step it calls, is in [`commands/README.md`](commands/R
 
 ## Quick start
 
-Node 22.6 or later, and pnpm.
+Node 22.6 or later.
 
 ```bash
-git clone https://github.com/Dhodraj/speclift.git
-cd speclift && pnpm install && pnpm build
-alias speclift="node $PWD/dist/cli/main.js"
+pnpm add -g speclift        # or: npm install -g speclift
 
 cd /path/to/your/port
 speclift init --source ../legacy --agent claude
 ```
+
+`--agent` takes `claude`, `cursor`, `copilot` or `agents`, and can be given more than
+once. `agents` writes the commands to `.agents/commands/speclift/` for any other agent.
 
 `init` writes `speclift/project.md` with its decisions open, and installs the
 commands into Claude Code. Answer the decisions, then:

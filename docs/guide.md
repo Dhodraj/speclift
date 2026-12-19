@@ -60,10 +60,10 @@ to a builder and a verifier are in [`docs/delegation/builder.md`](delegation/bui
 ## Quick start
 
 ```bash
-pnpm install && pnpm build
+pnpm add -g speclift
 
 cd /path/to/the/port
-node /path/to/speclift/dist/cli/main.js init --source ../legacy --agent claude
+speclift init --source ../legacy --agent claude
 ```
 
 The package ships `commands/`, `templates/` and `dist/`. Their illustrations use the invented
