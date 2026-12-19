@@ -1,0 +1,14 @@
+package.json
+  h_58f6c52efce567 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "94b3387242d14cf7c3b9ac654c67219956994184",
+  "prompts": {},
+  "humans": {
+    "h_58f6c52efce567": {
+      "author": "Dhodraj <dhodrajsdr192@gmail.com>"
+    }
+  }
+}
