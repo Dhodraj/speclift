@@ -1,6 +1,6 @@
 {
   "name": "speclift",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "SpecLift: spec-driven porting for AI agents. The spec is lifted out of the running system, and grows on every failed attempt.",
   "keywords": [
     "legacy",
