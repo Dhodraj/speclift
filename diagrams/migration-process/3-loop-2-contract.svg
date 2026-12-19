@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500" role="img" aria-label="The contract loop, from brief to closed, with the failure path">
+<style>
+  .box{fill:#FFFFFF;stroke:#1B2A38;stroke-width:2}
+  .boxg{fill:#FFFFFF;stroke:#1C6B5A;stroke-width:2}
+  .boxh{fill:#FFFFFF;stroke:#B07A18;stroke-width:2}
+  .boxb{fill:#FFFFFF;stroke:#33546B;stroke-width:2}
+  .gate{fill:#FFFFFF;stroke:#C4342E;stroke-width:2.5}
+  .band{fill:none;stroke:#C3D0DA;stroke-width:1;stroke-dasharray:4 4}
+  .bandg{fill:none;stroke:#1C6B5A;stroke-width:1.2;stroke-dasharray:5 4}
+  .bandh{fill:none;stroke:#B07A18;stroke-width:1.2;stroke-dasharray:5 4}
+  .t{font:600 14px 'Helvetica Neue',Arial,sans-serif;fill:#1B2A38}
+  .s{font:400 12px 'Helvetica Neue',Arial,sans-serif;fill:#5C7186}
+  .lbl{font:700 11px 'Helvetica Neue',Arial,sans-serif;fill:#1B2A38;letter-spacing:.09em}
+  .lblg{font:700 11px 'Helvetica Neue',Arial,sans-serif;fill:#1C6B5A;letter-spacing:.09em}
+  .lblh{font:700 11px 'Helvetica Neue',Arial,sans-serif;fill:#B07A18;letter-spacing:.09em}
+  .lblr{font:700 11px 'Helvetica Neue',Arial,sans-serif;fill:#C4342E;letter-spacing:.09em}
+  .hd{font:700 12px 'Helvetica Neue',Arial,sans-serif;fill:#1B2A38;letter-spacing:.09em}
+  .note{font:italic 400 13px Georgia,serif;fill:#5C7186}
+  .a{stroke:#5C7186;stroke-width:1.6;fill:none}
+  .ag{stroke:#1C6B5A;stroke-width:1.6;fill:none}
+  .ah{stroke:#B07A18;stroke-width:1.6;fill:none}
+  .ar{stroke:#C4342E;stroke-width:1.8;fill:none}
+  .rule{stroke:#C3D0DA;stroke-width:1}
+  @media (prefers-color-scheme: dark){
+    .box{fill:#16232E;stroke:#E4EBF1}.boxg{fill:#16232E;stroke:#58B49C}
+    .boxh{fill:#16232E;stroke:#E0AE55}.boxb{fill:#16232E;stroke:#8FB0C6}
+    .gate{fill:#16232E;stroke:#F08079}
+    .band{stroke:#3A4C5C}.bandg{stroke:#58B49C}.bandh{stroke:#E0AE55}
+    .t{fill:#E4EBF1}.s{fill:#93A6B7}.lbl{fill:#E4EBF1}.lblg{fill:#58B49C}
+    .lblh{fill:#E0AE55}.lblr{fill:#F08079}.hd{fill:#E4EBF1}.note{fill:#93A6B7}
+    .a{stroke:#93A6B7}.ag{stroke:#58B49C}.ah{stroke:#E0AE55}.ar{stroke:#F08079}
+    .rule{stroke:#3A4C5C}
+  }
+</style>
+<defs>
+  <marker id="t1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5C7186"/></marker>
+  <marker id="t2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1C6B5A"/></marker>
+  <marker id="t3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B07A18"/></marker>
+  <marker id="t4" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C4342E"/></marker>
+</defs>
+<text x="440" y="28" text-anchor="middle" class="lbl">LOOP 2 · CONTRACT</text>
+<text x="440" y="48" text-anchor="middle" class="s">One contract. Three attempts, then it stops and a person looks at it.</text>
+<rect x="40" y="96" width="170" height="60" rx="6" class="boxb"/><text x="125.0" y="123.0" text-anchor="middle" class="t">The contract</text><text x="125.0" y="141.0" text-anchor="middle" class="s">one named boundary</text>
+<rect x="250" y="96" width="170" height="60" rx="6" class="boxb"/><text x="335.0" y="123.0" text-anchor="middle" class="t">The brief</text><text x="335.0" y="141.0" text-anchor="middle" class="s">contract, behaviour, shape</text>
+<rect x="460" y="96" width="170" height="60" rx="6" class="box"/><text x="545.0" y="123.0" text-anchor="middle" class="t">Porting agent</text><text x="545.0" y="141.0" text-anchor="middle" class="s">builds it, changes nothing</text>
+<rect x="670" y="96" width="170" height="60" rx="6" class="box"/><text x="755.0" y="123.0" text-anchor="middle" class="t">Target code</text><text x="755.0" y="141.0" text-anchor="middle" class="s">the contract, built</text>
+<rect x="236" y="214" width="618" height="118" rx="10" class="bandg"/><text x="250" y="233" class="lblg">THE THREE CHECKS</text><text x="250" y="250" class="s">all three, not any one</text>
+<rect x="250" y="264" width="170" height="56" rx="6" class="boxg"/><text x="335.0" y="289.0" text-anchor="middle" class="t">Guard</text><text x="335.0" y="307.0" text-anchor="middle" class="s">structure, in seconds</text>
+<rect x="460" y="264" width="170" height="56" rx="6" class="boxg"/><text x="545.0" y="289.0" text-anchor="middle" class="t">Conformance</text><text x="545.0" y="307.0" text-anchor="middle" class="s">did it follow the template</text>
+<rect x="670" y="264" width="170" height="56" rx="6" class="boxg"/><text x="755.0" y="289.0" text-anchor="middle" class="t">Behaviour</text><text x="755.0" y="307.0" text-anchor="middle" class="s">does it still do the same</text>
+<rect x="460" y="374" width="170" height="56" rx="6" class="boxg"/><text x="545.0" y="399.0" text-anchor="middle" class="t">Contract closed</text><text x="545.0" y="417.0" text-anchor="middle" class="s">and kept in the archive</text>
+<path d="M210 126.0 L250 126.0" class="a" marker-end="url(#t1)"/>
+<path d="M420 126.0 L460 126.0" class="a" marker-end="url(#t1)"/>
+<path d="M630 126.0 L670 126.0" class="a" marker-end="url(#t1)"/>
+<path d="M755.0 156 L755 264 L755.0 264" class="a" marker-end="url(#t1)"/>
+<path d="M335.0 320 L335 344 L490 344 L490.0 374" class="ag" marker-end="url(#t2)"/>
+<path d="M545.0 320 L545.0 374" class="ag" marker-end="url(#t2)"/>
+<path d="M755.0 320 L755 344 L600 344 L600.0 374" class="ag" marker-end="url(#t2)"/>
+<path d="M825.0 264 L825 186 L335 186 L335.0 156" class="ar" marker-end="url(#t4)"/>
+<text x="575" y="178" text-anchor="middle" class="lblr">failed, and the attempt budget is not spent</text>
+<text x="440" y="366" text-anchor="middle" class="s">all three passed</text>
+<text x="440" y="456" text-anchor="middle" class="note">Attempts 1 and 2 rebuild from clean, and the counterexample joins the specification.</text>
+<text x="440" y="478" text-anchor="middle" class="note">After the third, the work is reverted and a person is asked.</text>
+</svg>

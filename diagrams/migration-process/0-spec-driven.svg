@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 508" width="900" height="508" role="img" aria-label="Normal spec-driven development compared with this, where the spec is mined and grows on every failure">
+<style>
+  .box{fill:#FFFFFF;stroke:#1B2A38;stroke-width:2}
+  .boxg{fill:#FFFFFF;stroke:#1C6B5A;stroke-width:2}
+  .boxh{fill:#FFFFFF;stroke:#B07A18;stroke-width:2}
+  .boxb{fill:#FFFFFF;stroke:#33546B;stroke-width:2}
+  .gate{fill:#FFFFFF;stroke:#C4342E;stroke-width:2.5}
+  .band{fill:none;stroke:#C3D0DA;stroke-width:1;stroke-dasharray:4 4}
+  .bandg{fill:none;stroke:#1C6B5A;stroke-width:1.2;stroke-dasharray:5 4}
+  .bandh{fill:none;stroke:#B07A18;stroke-width:1.2;stroke-dasharray:5 4}
+  .t{font:600 14px 'Helvetica Neue',Arial,sans-serif;fill:#1B2A38}
+  .s{font:400 12px 'Helvetica Neue',Arial,sans-serif;fill:#5C7186}
+  .lbl{font:700 11px 'Helvetica Neue',Arial,sans-serif;fill:#1B2A38;letter-spacing:.09em}
+  .lblg{font:700 11px 'Helvetica Neue',Arial,sans-serif;fill:#1C6B5A;letter-spacing:.09em}
+  .lblh{font:700 11px 'Helvetica Neue',Arial,sans-serif;fill:#B07A18;letter-spacing:.09em}
+  .lblr{font:700 11px 'Helvetica Neue',Arial,sans-serif;fill:#C4342E;letter-spacing:.09em}
+  .hd{font:700 12px 'Helvetica Neue',Arial,sans-serif;fill:#1B2A38;letter-spacing:.09em}
+  .note{font:italic 400 13px Georgia,serif;fill:#5C7186}
+  .a{stroke:#5C7186;stroke-width:1.6;fill:none}
+  .ag{stroke:#1C6B5A;stroke-width:1.6;fill:none}
+  .ah{stroke:#B07A18;stroke-width:1.6;fill:none}
+  .ar{stroke:#C4342E;stroke-width:1.8;fill:none}
+  .rule{stroke:#C3D0DA;stroke-width:1}
+  @media (prefers-color-scheme: dark){
+    .box{fill:#16232E;stroke:#E4EBF1}.boxg{fill:#16232E;stroke:#58B49C}
+    .boxh{fill:#16232E;stroke:#E0AE55}.boxb{fill:#16232E;stroke:#8FB0C6}
+    .gate{fill:#16232E;stroke:#F08079}
+    .band{stroke:#3A4C5C}.bandg{stroke:#58B49C}.bandh{stroke:#E0AE55}
+    .t{fill:#E4EBF1}.s{fill:#93A6B7}.lbl{fill:#E4EBF1}.lblg{fill:#58B49C}
+    .lblh{fill:#E0AE55}.lblr{fill:#F08079}.hd{fill:#E4EBF1}.note{fill:#93A6B7}
+    .a{stroke:#93A6B7}.ag{stroke:#58B49C}.ah{stroke:#E0AE55}.ar{stroke:#F08079}
+    .rule{stroke:#3A4C5C}
+  }
+</style>
+<defs>
+  <marker id="t1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5C7186"/></marker>
+  <marker id="t2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1C6B5A"/></marker>
+  <marker id="t3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B07A18"/></marker>
+  <marker id="t4" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C4342E"/></marker>
+</defs>
+<text x="450" y="28" text-anchor="middle" class="hd">What this is: spec-driven development, with the spec discovered instead of written</text>
+<text x="40" y="66" text-anchor="start" class="lbl">THE USUAL WAY</text>
+<rect x="40" y="80" width="176" height="56" rx="6" class="boxb"/><text x="128.0" y="105.0" text-anchor="middle" class="t">People write the spec</text><text x="128.0" y="123.0" text-anchor="middle" class="s">before anything is built</text>
+<rect x="296" y="80" width="156" height="56" rx="6" class="box"/><text x="374.0" y="113.0" text-anchor="middle" class="t">An agent builds</text>
+<rect x="532" y="80" width="186" height="56" rx="6" class="boxg"/><text x="625.0" y="113.0" text-anchor="middle" class="t">Check against the spec</text>
+<path d="M216 108.0 L296 108.0" class="a" marker-end="url(#t1)"/>
+<path d="M452 108.0 L532 108.0" class="a" marker-end="url(#t1)"/>
+<text x="40" y="168" text-anchor="start" class="note">The spec is finished before the work starts, and it does not change much.</text>
+<line x1="40" y1="192" x2="860" y2="192" class="rule"/>
+<text x="40" y="224" text-anchor="start" class="lblh">HERE</text>
+<rect x="24" y="275" width="152" height="70" rx="6" class="box"/><text x="100.0" y="307.0" text-anchor="middle" class="t">A running system</text><text x="100.0" y="325.0" text-anchor="middle" class="s">that nobody wrote down</text>
+<rect x="206" y="230" width="252" height="160" rx="6" class="boxb"/><text x="332.0" y="254" text-anchor="middle" class="t">The specification</text><text x="222" y="278" class="s">what it must do</text><text x="222" y="297" class="s">what it must never do</text><text x="222" y="316" class="s">how it must be built</text><text x="222" y="335" class="s">what it does that nobody wrote down</text><text x="222" y="354" class="s"></text><text x="222" y="373" class="s">it only ever grows</text>
+<rect x="500" y="275" width="152" height="70" rx="6" class="box"/><text x="576.0" y="307.0" text-anchor="middle" class="t">An agent builds</text><text x="576.0" y="325.0" text-anchor="middle" class="s">one contract</text>
+<rect x="700" y="275" width="164" height="70" rx="6" class="boxg"/><text x="782.0" y="307.0" text-anchor="middle" class="t">Three checks</text><text x="782.0" y="325.0" text-anchor="middle" class="s">all three, not any one</text>
+<path d="M176 310.0 L206 310.0" class="a" marker-end="url(#t1)"/>
+<path d="M458 310.0 L500 310.0" class="a" marker-end="url(#t1)"/>
+<path d="M652 310.0 L700 310.0" class="a" marker-end="url(#t1)"/>
+<path d="M782.0 345 L782 428 L332 428 L332.0 390" class="ar" marker-end="url(#t4)"/>
+<text x="557" y="420" text-anchor="middle" class="lblr">every failure joins the specification, permanently</text>
+<text x="100" y="366" text-anchor="middle" class="s">mined, once</text>
+<text x="479" y="262" text-anchor="middle" class="s">brief</text>
+<text x="40" y="464" text-anchor="start" class="note">The specification is the main thing this work produces. The ported code is the easy half.</text>
+<text x="40" y="486" text-anchor="start" class="note">That is why a failed attempt is never wasted: it makes the specification bigger.</text>
+</svg>

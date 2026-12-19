@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 940" width="1400" height="940" role="img" aria-label="Lift and shift against SpecLift. In lift and shift the code moves to the new system and the behaviour nobody wrote down falls away. In SpecLift the spec is lifted out of the old system first, then the code moves onto it one contract at a time, and a failure adds a case to the spec. Below, the principles it is built on.">
+<style>
+  /*FONTS*/
+  .h{font:800 36px Geist,'Helvetica Neue',Arial,sans-serif;fill:#1B2A38;letter-spacing:-.03em}
+  .lbl{font:500 16px 'Geist Mono',Menlo,monospace;letter-spacing:.12em}
+  .t{font:600 22px Geist,'Helvetica Neue',Arial,sans-serif}
+  .s{font:400 18px Geist,'Helvetica Neue',Arial,sans-serif;fill:#5C7186}
+  .chip{font:600 17px Geist,'Helvetica Neue',Arial,sans-serif}
+  .chipk{font:400 16px Geist,'Helvetica Neue',Arial,sans-serif;fill:#5C7186}
+  .pr{font:600 20px Geist,'Helvetica Neue',Arial,sans-serif;fill:#1B2A38}
+  .prs{font:400 17px Geist,'Helvetica Neue',Arial,sans-serif;fill:#5C7186}
+  .note{font:600 19px Geist,'Helvetica Neue',Arial,sans-serif;fill:#1C6B5A}
+
+  .move{animation:move 12s ease-in-out infinite both}
+  .drop1{animation:drop 12s ease-in infinite both}
+  .drop2{animation:drop 12s ease-in infinite both;animation-delay:.25s}
+  .drop3{animation:drop 12s ease-in infinite both;animation-delay:.5s}
+  .lost{animation:lost 12s linear infinite both}
+  .spec{animation:lift 12s ease-in-out infinite both}
+  .c1{animation:c1 12s ease-in-out infinite both}
+  .c2{animation:c2 12s ease-in-out infinite both}
+  .c3{animation:c3 12s ease-in-out infinite both}
+  .fail{animation:fail 12s linear infinite both}
+  .grow{animation:grow 12s linear infinite both}
+  @keyframes move{0%,8%{transform:translateX(-992px)}30%,100%{transform:translateX(0)}}
+  @keyframes drop{0%,10%{transform:translate(0,0);opacity:1}22%,100%{transform:translate(0,30px);opacity:0}}
+  @keyframes lost{0%,26%{opacity:0}32%,100%{opacity:1}}
+  @keyframes lift{0%,34%{transform:translate(-360px,40px);opacity:0}46%,100%{transform:translate(0,0);opacity:1}}
+  @keyframes c1{0%,50%{transform:translateX(-160px);opacity:0}58%,100%{transform:translateX(0);opacity:1}}
+  @keyframes c2{0%,60%{transform:translateX(-160px);opacity:0}68%,100%{transform:translateX(0);opacity:1}}
+  @keyframes c3{0%,72%{transform:translateX(-160px);opacity:0}80%,100%{transform:translateX(0);opacity:1}}
+  @keyframes fail{0%,64%{opacity:0}66%,72%{opacity:1}76%,100%{opacity:0}}
+  @keyframes grow{0%,68%{opacity:0}72%,100%{opacity:1}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.fail{opacity:0}.drop1,.drop2,.drop3{opacity:.35}}
+</style>
+<defs><marker id="hk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9FB0BF"/></marker></defs>
+<rect x="1" y="1" width="1398" height="938" rx="18" fill="#FFFFFF" stroke="#C3D0DA" stroke-width="2"/>
+
+<text x="48" y="72" class="h">Lift and shift moves the code. SpecLift lifts the spec first.</text>
+
+<!-- lane 1 -->
+<text x="48" y="126" class="lbl" fill="#C4342E">LIFT AND SHIFT</text>
+<rect x="48" y="142" width="300" height="210" rx="12" fill="#FFFFFF" stroke="#33546B" stroke-width="2.5"/>
+<text x="70" y="176" class="lbl" fill="#33546B">OLD SYSTEM</text>
+<rect x="70" y="192" width="170" height="13" rx="3" fill="#C3D0DA"/><rect x="70" y="213" width="220" height="13" rx="3" fill="#C3D0DA"/><rect x="70" y="234" width="140" height="13" rx="3" fill="#C3D0DA"/>
+<g class="drop1"><rect x="70" y="262" width="136" height="34" rx="17" fill="#FFF4F3" stroke="#C4342E"/><text x="138" y="285" text-anchor="middle" class="chip" fill="#C4342E">30 s timeout</text></g>
+<g class="drop2"><rect x="214" y="262" width="114" height="34" rx="17" fill="#FFF4F3" stroke="#C4342E"/><text x="271" y="285" text-anchor="middle" class="chip" fill="#C4342E">row order</text></g>
+<g class="drop3"><rect x="70" y="304" width="150" height="34" rx="17" fill="#FFF4F3" stroke="#C4342E"/><text x="145" y="327" text-anchor="middle" class="chip" fill="#C4342E">error wording</text></g>
+
+<path d="M358 247 H1028" stroke="#9FB0BF" stroke-width="2" stroke-dasharray="6 6" fill="none" marker-end="url(#hk)"/>
+
+<rect x="1040" y="142" width="312" height="210" rx="12" fill="#FFFFFF" stroke="#33546B" stroke-width="2.5"/>
+<text x="1062" y="176" class="lbl" fill="#33546B">NEW SYSTEM</text>
+<g class="move"><rect x="1062" y="192" width="170" height="13" rx="3" fill="#33546B"/><rect x="1062" y="213" width="220" height="13" rx="3" fill="#33546B"/><rect x="1062" y="234" width="140" height="13" rx="3" fill="#33546B"/></g>
+<g class="lost"><text x="1062" y="290" class="t" fill="#C4342E">Tests pass.</text><text x="1062" y="318" class="s">Behaviour nobody wrote</text><text x="1062" y="340" class="s">down is gone.</text></g>
+
+<line x1="48" y1="384" x2="1352" y2="384" stroke="#E3E9EE" stroke-width="2"/>
+
+<!-- lane 2 -->
+<text x="48" y="428" class="lbl" fill="#1C6B5A">SPECLIFT</text>
+<rect x="48" y="444" width="300" height="230" rx="12" fill="#FFFFFF" stroke="#33546B" stroke-width="2.5"/>
+<text x="70" y="478" class="lbl" fill="#33546B">OLD SYSTEM</text>
+<rect x="70" y="494" width="170" height="13" rx="3" fill="#C3D0DA"/><rect x="70" y="515" width="220" height="13" rx="3" fill="#C3D0DA"/><rect x="70" y="536" width="140" height="13" rx="3" fill="#C3D0DA"/>
+<text x="70" y="612" class="s">frozen, still serving,</text>
+<text x="70" y="638" class="s">every behaviour mined</text>
+
+<g class="spec">
+  <rect x="404" y="434" width="400" height="250" rx="12" fill="#F1F7F5" stroke="#1C6B5A" stroke-width="2.5"/>
+  <text x="426" y="468" class="lbl" fill="#1C6B5A">THE SPEC, LIFTED OUT</text>
+  <rect x="426" y="484" width="356" height="38" rx="19" fill="#FFFFFF" stroke="#1C6B5A"/><text x="444" y="509" class="chip" fill="#1C6B5A">30 s timeout</text><text x="764" y="509" text-anchor="end" class="chipk">seen in a capture</text>
+  <rect x="426" y="530" width="356" height="38" rx="19" fill="#FFFFFF" stroke="#1C6B5A"/><text x="444" y="555" class="chip" fill="#1C6B5A">row order</text><text x="764" y="555" text-anchor="end" class="chipk">read in the code</text>
+  <rect x="426" y="576" width="356" height="38" rx="19" fill="#FFFFFF" stroke="#1C6B5A"/><text x="444" y="601" class="chip" fill="#1C6B5A">error wording</text><text x="764" y="601" text-anchor="end" class="chipk">decided by a person</text>
+  <g class="grow"><rect x="426" y="622" width="356" height="38" rx="19" fill="#FFFBF2" stroke="#B07A18" stroke-dasharray="5 4"/><text x="444" y="647" class="chip" fill="#B07A18">+ a case from a failed attempt</text></g>
+</g>
+
+<path d="M814 572 H1028" stroke="#9FB0BF" stroke-width="2" fill="none" marker-end="url(#hk)"/>
+<text x="921" y="556" text-anchor="middle" class="lbl" fill="#5C7186">ONE AT A TIME</text>
+
+<rect x="1040" y="444" width="312" height="230" rx="12" fill="#FFFFFF" stroke="#1C6B5A" stroke-width="2.5"/>
+<text x="1062" y="478" class="lbl" fill="#1C6B5A">NEW SYSTEM</text>
+<g class="c1"><rect x="1062" y="496" width="268" height="44" rx="8" fill="#1B2A38"/><text x="1080" y="524" class="chip" fill="#FFFFFF">contract 1</text><text x="1312" y="524" text-anchor="end" class="chip" fill="#7FD1B9">checks pass</text></g>
+<g class="c2"><rect x="1062" y="550" width="268" height="44" rx="8" fill="#1B2A38"/><text x="1080" y="578" class="chip" fill="#FFFFFF">contract 2</text><text x="1312" y="578" text-anchor="end" class="chip" fill="#7FD1B9">checks pass</text></g>
+<g class="fail"><rect x="1062" y="550" width="268" height="44" rx="8" fill="#C4342E"/><text x="1080" y="578" class="chip" fill="#FFFFFF">contract 2</text><text x="1312" y="578" text-anchor="end" class="chip" fill="#FFFFFF">failed: spec grows</text></g>
+<g class="c3"><rect x="1062" y="604" width="268" height="44" rx="8" fill="#1B2A38"/><text x="1080" y="632" class="chip" fill="#FFFFFF">contract 3</text><text x="1312" y="632" text-anchor="end" class="chip" fill="#7FD1B9">checks pass</text></g>
+
+<!-- principles -->
+<line x1="48" y1="714" x2="1352" y2="714" stroke="#E3E9EE" stroke-width="2"/>
+<text x="48" y="752" class="lbl" fill="#1B2A38">BUILT ON PRINCIPLES YOU ALREADY TRUST</text>
+<text x="48" y="794" class="pr">Characterization tests</text><text x="48" y="818" class="prs">record what the code does</text>
+<text x="500" y="794" class="pr">Seams</text><text x="500" y="818" class="prs">cut only where it can be cut</text>
+<text x="952" y="794" class="pr">Held-out test set</text><text x="952" y="818" class="prs">sealed checks, opened at the gate</text>
+<text x="48" y="866" class="pr">Function-preserving moves</text><text x="48" y="890" class="prs">structure changes, behaviour does not</text>
+<text x="500" y="866" class="pr">Spec-driven development</text><text x="500" y="890" class="prs">a scenario is a check</text>
+<text x="952" y="866" class="note">Not new principles.</text><text x="952" y="890" class="note">A CLI that enforces them.</text>
+</svg>

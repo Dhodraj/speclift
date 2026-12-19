@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 724" width="1240" height="724" role="img" aria-label="The whole migration process on one page, with the specification above and the loops below">
+<style>
+  .box{fill:#FFFFFF;stroke:#1B2A38;stroke-width:2}
+  .boxg{fill:#FFFFFF;stroke:#1C6B5A;stroke-width:2}
+  .boxh{fill:#FFFFFF;stroke:#B07A18;stroke-width:2}
+  .boxb{fill:#FFFFFF;stroke:#33546B;stroke-width:2}
+  .gate{fill:#FFFFFF;stroke:#C4342E;stroke-width:2.5}
+  .band{fill:none;stroke:#C3D0DA;stroke-width:1;stroke-dasharray:4 4}
+  .bandg{fill:none;stroke:#1C6B5A;stroke-width:1.2;stroke-dasharray:5 4}
+  .bandh{fill:none;stroke:#B07A18;stroke-width:1.2;stroke-dasharray:5 4}
+  .t{font:600 14px 'Helvetica Neue',Arial,sans-serif;fill:#1B2A38}
+  .s{font:400 12px 'Helvetica Neue',Arial,sans-serif;fill:#5C7186}
+  .lbl{font:700 11px 'Helvetica Neue',Arial,sans-serif;fill:#1B2A38;letter-spacing:.09em}
+  .lblg{font:700 11px 'Helvetica Neue',Arial,sans-serif;fill:#1C6B5A;letter-spacing:.09em}
+  .lblh{font:700 11px 'Helvetica Neue',Arial,sans-serif;fill:#B07A18;letter-spacing:.09em}
+  .lblr{font:700 11px 'Helvetica Neue',Arial,sans-serif;fill:#C4342E;letter-spacing:.09em}
+  .hd{font:700 12px 'Helvetica Neue',Arial,sans-serif;fill:#1B2A38;letter-spacing:.09em}
+  .note{font:italic 400 13px Georgia,serif;fill:#5C7186}
+  .a{stroke:#5C7186;stroke-width:1.6;fill:none}
+  .ag{stroke:#1C6B5A;stroke-width:1.6;fill:none}
+  .ah{stroke:#B07A18;stroke-width:1.6;fill:none}
+  .ar{stroke:#C4342E;stroke-width:1.8;fill:none}
+  .rule{stroke:#C3D0DA;stroke-width:1}
+  @media (prefers-color-scheme: dark){
+    .box{fill:#16232E;stroke:#E4EBF1}.boxg{fill:#16232E;stroke:#58B49C}
+    .boxh{fill:#16232E;stroke:#E0AE55}.boxb{fill:#16232E;stroke:#8FB0C6}
+    .gate{fill:#16232E;stroke:#F08079}
+    .band{stroke:#3A4C5C}.bandg{stroke:#58B49C}.bandh{stroke:#E0AE55}
+    .t{fill:#E4EBF1}.s{fill:#93A6B7}.lbl{fill:#E4EBF1}.lblg{fill:#58B49C}
+    .lblh{fill:#E0AE55}.lblr{fill:#F08079}.hd{fill:#E4EBF1}.note{fill:#93A6B7}
+    .a{stroke:#93A6B7}.ag{stroke:#58B49C}.ah{stroke:#E0AE55}.ar{stroke:#F08079}
+    .rule{stroke:#3A4C5C}
+  }
+</style>
+<defs>
+  <marker id="t1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5C7186"/></marker>
+  <marker id="t2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1C6B5A"/></marker>
+  <marker id="t3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B07A18"/></marker>
+  <marker id="t4" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C4342E"/></marker>
+</defs>
+<text x="620" y="30" text-anchor="middle" class="hd">SpecLift: the whole process on one page</text>
+<text x="620" y="48" text-anchor="middle" class="s">Spec-driven development, where the specification is mined from a running system and grows on every failure</text>
+<rect x="40" y="66" width="1160" height="106" rx="10" class="bandg"/><text x="54" y="85" class="lblg">THE SPECIFICATION</text><text x="54" y="102" class="s">mined once, then it only ever grows, and it is never cut down</text>
+<rect x="60" y="112" width="200" height="48" rx="6" class="boxg"/><text x="160.0" y="133.0" text-anchor="middle" class="t">Capability master</text><text x="160.0" y="151.0" text-anchor="middle" class="s">what the product promises</text>
+<rect x="280" y="112" width="200" height="48" rx="6" class="boxg"/><text x="380.0" y="133.0" text-anchor="middle" class="t">Seam class</text><text x="380.0" y="151.0" text-anchor="middle" class="s">what can be cut, and how</text>
+<rect x="500" y="112" width="200" height="48" rx="6" class="boxg"/><text x="600.0" y="133.0" text-anchor="middle" class="t">Templates</text><text x="600.0" y="151.0" text-anchor="middle" class="s">how it must be built</text>
+<rect x="720" y="112" width="200" height="48" rx="6" class="boxg"/><text x="820.0" y="133.0" text-anchor="middle" class="t">Parity tests</text><text x="820.0" y="151.0" text-anchor="middle" class="s">tuned; held-out slice if used</text>
+<rect x="940" y="112" width="200" height="48" rx="6" class="boxg"/><text x="1040.0" y="133.0" text-anchor="middle" class="t">Undocumented</text><text x="1040.0" y="151.0" text-anchor="middle" class="s">what nobody wrote down</text>
+<rect x="40" y="218" width="220" height="396" rx="10" class="band"/><text x="54" y="237" class="lbl">1 · SETUP · ASSESS, DECLARE</text><text x="54" y="254" class="s">runs once, identity first</text>
+<rect x="56" y="266" width="188" height="50" rx="6" class="gate"/><text x="150.0" y="288.0" text-anchor="middle" class="t">Source identity</text><text x="150.0" y="306.0" text-anchor="middle" class="s">is this the deployed code</text>
+<rect x="56" y="324" width="188" height="46" rx="6" class="boxb"/><text x="150.0" y="344.0" text-anchor="middle" class="t">Source code</text><text x="150.0" y="362.0" text-anchor="middle" class="s">frozen, still serving</text>
+<rect x="56" y="378" width="188" height="46" rx="6" class="boxb"/><text x="150.0" y="398.0" text-anchor="middle" class="t">Evidence</text><text x="150.0" y="416.0" text-anchor="middle" class="s">the best of twenty sources</text>
+<line x1="56" y1="436" x2="244" y2="436" class="rule"/>
+<rect x="56" y="450" width="188" height="44" rx="6" class="box"/><text x="150.0" y="469.0" text-anchor="middle" class="t">Characterization</text><text x="150.0" y="487.0" text-anchor="middle" class="s">agents read the code</text>
+<rect x="56" y="502" width="188" height="44" rx="6" class="box"/><text x="150.0" y="521.0" text-anchor="middle" class="t">Template generation</text><text x="150.0" y="539.0" text-anchor="middle" class="s">from the target architecture</text>
+<rect x="56" y="554" width="188" height="44" rx="6" class="boxg"/><text x="150.0" y="573.0" text-anchor="middle" class="t">Detector calibration</text><text x="150.0" y="591.0" text-anchor="middle" class="s">every check, tested first</text>
+<rect x="290" y="218" width="660" height="396" rx="10" class="bandh"/><text x="304" y="237" class="lblh">2 · LOOP 1 · CAPABILITY · PORT</text><text x="304" y="254" class="s">one at a time, when the last one closed</text>
+<rect x="312" y="266" width="190" height="54" rx="6" class="boxh"/><text x="407.0" y="290.0" text-anchor="middle" class="t">Pick one capability</text><text x="407.0" y="308.0" text-anchor="middle" class="s">or one contract</text>
+<rect x="524" y="266" width="190" height="54" rx="6" class="boxh"/><text x="619.0" y="290.0" text-anchor="middle" class="t">Can it be cut?</text><text x="619.0" y="308.0" text-anchor="middle" class="s">clean, or add a seam</text>
+<rect x="736" y="266" width="190" height="54" rx="6" class="boxh"/><text x="831.0" y="290.0" text-anchor="middle" class="t">Cut into contracts</text><text x="831.0" y="308.0" text-anchor="middle" class="s">in dependency order</text>
+<rect x="316" y="386" width="608" height="130" rx="10" class="band"/><text x="330" y="405" class="lbl">3 · LOOP 2 · CONTRACT · PORT</text><text x="330" y="422" class="s">one contract, three attempts</text>
+<rect x="328" y="430" width="100" height="52" rx="6" class="boxb"/><text x="378.0" y="453.0" text-anchor="middle" class="t">Brief</text><text x="378.0" y="471.0" text-anchor="middle" class="s">one file</text>
+<rect x="440" y="430" width="100" height="52" rx="6" class="box"/><text x="490.0" y="453.0" text-anchor="middle" class="t">Agent</text><text x="490.0" y="471.0" text-anchor="middle" class="s">builds it</text>
+<rect x="552" y="408" width="136" height="96" rx="10" class="bandg"/><text x="566" y="427" class="lblg">4 · LOOP 3</text>
+<rect x="564" y="432" width="112" height="48" rx="6" class="boxg"/><text x="620.0" y="453.0" text-anchor="middle" class="t">Guard</text><text x="620.0" y="471.0" text-anchor="middle" class="s">true or false</text>
+<rect x="700" y="430" width="100" height="52" rx="6" class="boxg"/><text x="750.0" y="453.0" text-anchor="middle" class="t">Checks</text><text x="750.0" y="471.0" text-anchor="middle" class="s">the other two</text>
+<rect x="812" y="430" width="100" height="52" rx="6" class="boxg"/><text x="862.0" y="453.0" text-anchor="middle" class="t">Closed</text><text x="862.0" y="471.0" text-anchor="middle" class="s">archived</text>
+<rect x="312" y="542" width="190" height="48" rx="6" class="boxh"/><text x="407.0" y="563.0" text-anchor="middle" class="t">Still worth doing?</text><text x="407.0" y="581.0" text-anchor="middle" class="s">the business moves on</text>
+<rect x="524" y="542" width="190" height="48" rx="6" class="boxh"/><text x="619.0" y="563.0" text-anchor="middle" class="t">Measure the rate</text><text x="619.0" y="581.0" text-anchor="middle" class="s">closed, per capability</text>
+<rect x="980" y="218" width="220" height="300" rx="10" class="band"/><text x="994" y="237" class="lblr">5 · THE GATE</text><text x="994" y="254" class="s">once, and no way back</text>
+<rect x="996" y="258" width="188" height="60" rx="6" class="gate"/><text x="1090.0" y="285.0" text-anchor="middle" class="t">Gate decision</text><text x="1090.0" y="303.0" text-anchor="middle" class="s">held-out slice opened, if any</text>
+<rect x="996" y="348" width="188" height="50" rx="6" class="gate"/><text x="1090.0" y="370.0" text-anchor="middle" class="t">Cut over</text><text x="1090.0" y="388.0" text-anchor="middle" class="s">one client at a time</text>
+<rect x="996" y="420" width="188" height="50" rx="6" class="gate"/><text x="1090.0" y="442.0" text-anchor="middle" class="t">Done</text><text x="1090.0" y="460.0" text-anchor="middle" class="s">the source can retire</text>
+<path d="M56 472.0 L26 472.0 L26 119.0 L40 119.0" class="a" marker-end="url(#t1)"/>
+<text x="34" y="210" text-anchor="start" class="s">mined, once</text>
+<path d="M620.0 172 L620.0 218" class="ag" marker-end="url(#t2)"/>
+<text x="628" y="200" text-anchor="start" class="lblg">drives every step</text>
+<path d="M750.0 482 L750 648 L1222 648 L1222 119 L1200 119.0" class="ar" marker-end="url(#t4)"/>
+<text x="986" y="636" text-anchor="middle" class="lblr">every failure joins the specification, permanently</text>
+<path d="M244 576.0 L272 576.0 L272 293.0 L312 293.0" class="a" marker-end="url(#t1)"/>
+<path d="M502 293.0 L524 293.0" class="ah" marker-end="url(#t3)"/>
+<path d="M714 293.0 L736 293.0" class="ah" marker-end="url(#t3)"/>
+<path d="M831.0 320 L831 352 L322 352 L322 456 L328 456.0" class="ah" marker-end="url(#t3)"/>
+<path d="M428 456.0 L440 456.0" class="a" marker-end="url(#t1)"/>
+<path d="M540 456.0 L564 456.0" class="a" marker-end="url(#t1)"/>
+<path d="M676 456.0 L700 456.0" class="ag" marker-end="url(#t2)"/>
+<path d="M800 456.0 L812 456.0" class="ag" marker-end="url(#t2)"/>
+<path d="M862.0 482 L862 528 L619 528 L619.0 542" class="ah" marker-end="url(#t3)"/>
+<path d="M524 566.0 L502 566.0" class="ah" marker-end="url(#t3)"/>
+<path d="M312 566.0 L302 566 L302 293 L312 293.0" class="ah" marker-end="url(#t3)"/>
+<text x="306" y="534" text-anchor="start" class="note">and round again</text>
+<path d="M950 586.0 L973 586 L973 288 L996 288.0" class="ar" marker-end="url(#t4)"/>
+<text x="946" y="578" text-anchor="end" class="s">every capability closed</text>
+<path d="M1090.0 318 L1090.0 348" class="ar" marker-end="url(#t4)"/>
+<path d="M1090.0 398 L1090.0 420" class="ar" marker-end="url(#t4)"/>
+<text x="40" y="686" text-anchor="start" class="note">Read it in one line: mine the specification, let it drive the loops, and send every failure back into it.</text>
+<text x="40" y="706" text-anchor="start" class="note">A person is needed in four places only: which contract is next, a new check, an escalation, and the gate.</text>
+</svg>

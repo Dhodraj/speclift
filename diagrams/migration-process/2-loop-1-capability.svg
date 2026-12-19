@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 436" width="880" height="436" role="img" aria-label="The capability loop, from picking one to measuring the rate">
+<style>
+  .box{fill:#FFFFFF;stroke:#1B2A38;stroke-width:2}
+  .boxg{fill:#FFFFFF;stroke:#1C6B5A;stroke-width:2}
+  .boxh{fill:#FFFFFF;stroke:#B07A18;stroke-width:2}
+  .boxb{fill:#FFFFFF;stroke:#33546B;stroke-width:2}
+  .gate{fill:#FFFFFF;stroke:#C4342E;stroke-width:2.5}
+  .band{fill:none;stroke:#C3D0DA;stroke-width:1;stroke-dasharray:4 4}
+  .bandg{fill:none;stroke:#1C6B5A;stroke-width:1.2;stroke-dasharray:5 4}
+  .bandh{fill:none;stroke:#B07A18;stroke-width:1.2;stroke-dasharray:5 4}
+  .t{font:600 14px 'Helvetica Neue',Arial,sans-serif;fill:#1B2A38}
+  .s{font:400 12px 'Helvetica Neue',Arial,sans-serif;fill:#5C7186}
+  .lbl{font:700 11px 'Helvetica Neue',Arial,sans-serif;fill:#1B2A38;letter-spacing:.09em}
+  .lblg{font:700 11px 'Helvetica Neue',Arial,sans-serif;fill:#1C6B5A;letter-spacing:.09em}
+  .lblh{font:700 11px 'Helvetica Neue',Arial,sans-serif;fill:#B07A18;letter-spacing:.09em}
+  .lblr{font:700 11px 'Helvetica Neue',Arial,sans-serif;fill:#C4342E;letter-spacing:.09em}
+  .hd{font:700 12px 'Helvetica Neue',Arial,sans-serif;fill:#1B2A38;letter-spacing:.09em}
+  .note{font:italic 400 13px Georgia,serif;fill:#5C7186}
+  .a{stroke:#5C7186;stroke-width:1.6;fill:none}
+  .ag{stroke:#1C6B5A;stroke-width:1.6;fill:none}
+  .ah{stroke:#B07A18;stroke-width:1.6;fill:none}
+  .ar{stroke:#C4342E;stroke-width:1.8;fill:none}
+  .rule{stroke:#C3D0DA;stroke-width:1}
+  @media (prefers-color-scheme: dark){
+    .box{fill:#16232E;stroke:#E4EBF1}.boxg{fill:#16232E;stroke:#58B49C}
+    .boxh{fill:#16232E;stroke:#E0AE55}.boxb{fill:#16232E;stroke:#8FB0C6}
+    .gate{fill:#16232E;stroke:#F08079}
+    .band{stroke:#3A4C5C}.bandg{stroke:#58B49C}.bandh{stroke:#E0AE55}
+    .t{fill:#E4EBF1}.s{fill:#93A6B7}.lbl{fill:#E4EBF1}.lblg{fill:#58B49C}
+    .lblh{fill:#E0AE55}.lblr{fill:#F08079}.hd{fill:#E4EBF1}.note{fill:#93A6B7}
+    .a{stroke:#93A6B7}.ag{stroke:#58B49C}.ah{stroke:#E0AE55}.ar{stroke:#F08079}
+    .rule{stroke:#3A4C5C}
+  }
+</style>
+<defs>
+  <marker id="t1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5C7186"/></marker>
+  <marker id="t2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1C6B5A"/></marker>
+  <marker id="t3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B07A18"/></marker>
+  <marker id="t4" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C4342E"/></marker>
+</defs>
+<text x="440" y="28" text-anchor="middle" class="lblh">LOOP 1 · CAPABILITY</text>
+<text x="440" y="48" text-anchor="middle" class="s">One capability at a time. It runs again when the last one closed, never on a clock.</text>
+<rect x="60" y="92" width="190" height="66" rx="6" class="boxh"/><text x="155.0" y="122.0" text-anchor="middle" class="t">Pick one capability</text><text x="155.0" y="140.0" text-anchor="middle" class="s">the only way in</text>
+<rect x="340" y="92" width="190" height="66" rx="6" class="boxh"/><text x="435.0" y="122.0" text-anchor="middle" class="t">Can it be cut?</text><text x="435.0" y="140.0" text-anchor="middle" class="s">clean, or needs a seam</text>
+<rect x="620" y="92" width="200" height="66" rx="6" class="boxh"/><text x="720.0" y="122.0" text-anchor="middle" class="t">Cut it into contracts</text><text x="720.0" y="140.0" text-anchor="middle" class="s">in dependency order</text>
+<rect x="596" y="200" width="248" height="112" rx="10" class="band"/><text x="610" y="219" class="lbl">LOOP 2 runs, once per contract</text><text x="610" y="236" class="s">independent ones at once</text>
+<rect x="620" y="248" width="200" height="44" rx="6" class="box"/><text x="720.0" y="275.0" text-anchor="middle" class="t">every contract closed</text>
+<rect x="340" y="336" width="190" height="66" rx="6" class="boxh"/><text x="435.0" y="366.0" text-anchor="middle" class="t">Measure the rate</text><text x="435.0" y="384.0" text-anchor="middle" class="s">closed, per capability</text>
+<rect x="60" y="336" width="190" height="66" rx="6" class="boxh"/><text x="155.0" y="366.0" text-anchor="middle" class="t">Still worth doing?</text><text x="155.0" y="384.0" text-anchor="middle" class="s">the business may have moved</text>
+<path d="M250 125.0 L340 125.0" class="ah" marker-end="url(#t3)"/>
+<path d="M530 125.0 L620 125.0" class="ah" marker-end="url(#t3)"/>
+<path d="M720.0 158 L720.0 180 L830 180 L830 270.0 L820 270.0" class="ah" marker-end="url(#t3)"/>
+<path d="M620 270.0 L435.0 270.0 L435.0 336" class="ah" marker-end="url(#t3)"/>
+<path d="M340 369.0 L250 369.0" class="ah" marker-end="url(#t3)"/>
+<path d="M155.0 336 L155.0 158" class="ah" marker-end="url(#t3)"/>
+<text x="165" y="256" text-anchor="start" class="note">and round again</text>
+<text x="295" y="112" text-anchor="middle" class="s">yes</text>
+<text x="292" y="362" text-anchor="middle" class="s">then</text>
+</svg>

@@ -1,0 +1,48 @@
+{
+  "name": "speclift",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SpecLift: spec-driven porting for AI agents. The spec is lifted out of the running system, and grows on every failed attempt.",
+  "keywords": [
+    "legacy",
+    "migration",
+    "spec-driven",
+    "ai-agents",
+    "characterization-tests",
+    "cli"
+  ],
+  "author": "Dhodraj Sundaram",
+  "homepage": "https://github.com/Dhodraj/speclift#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dhodraj/speclift.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Dhodraj/speclift/issues"
+  },
+  "type": "module",
+  "bin": {
+    "speclift": "dist/cli/main.js"
+  },
+  "files": [
+    "dist",
+    "templates",
+    "commands"
+  ],
+  "engines": {
+    "node": ">=22.6"
+  },
+  "packageManager": "pnpm@10.28.0",
+  "scripts": {
+    "build": "tsc",
+    "dev": "node --experimental-strip-types src/cli/main.ts",
+    "test": "node --test --experimental-strip-types \"test/**/*.test.ts\"",
+    "check": "tsc --noEmit -p tsconfig.check.json",
+    "purity": "command -v rg >/dev/null || { echo 'purity needs ripgrep (rg) on PATH'; exit 1; }; rg --quiet -e \"^\\s*(import|export)\\b.* from ['\\\"]node:\" -e \"import\\(\\s*['\\\"]node:\" src/domain && { echo 'domain imports node:'; exit 1; }; rg --quiet \"^\\s*(export\\s+)?(default\\s+)?(declare\\s+)?interface\\s+\\w\" src && { echo 'src declares an interface (conventions §4)'; exit 1; }; echo 'domain is pure, and src declares no interface'"
+  },
+  "devDependencies": {
+    "@types/node": "^22.6.0",
+    "typescript": "^5.7.0"
+  },
+  "license": "MIT"
+}
