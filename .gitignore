@@ -9,3 +9,4 @@ __pycache__/
 # build
 node_modules/
 dist/
+npm_recovery_codes.txt
